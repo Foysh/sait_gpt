@@ -1,0 +1,21 @@
+{
+  "name": "Киото Хобби",
+  "short_name": "Киото Хобби",
+  "lang": "ru",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#e9dfca",
+  "theme_color": "#1a191f",
+  "icons": [
+    {
+      "src": "img/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "img/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

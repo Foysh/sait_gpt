@@ -1,0 +1,13 @@
+{
+  "name": "kyoto-hobby",
+  "version": "4.0.0",
+  "private": true,
+  "description": "Сайт «Киото Хобби» (ЛР №10)",
+  "scripts": {
+    "start": "node server.js",
+    "build": "python tools/build.py"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
